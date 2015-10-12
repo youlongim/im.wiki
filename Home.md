@@ -5,7 +5,7 @@ Welcome to the im wiki!
 ##创建群组
 * Path: /group  
 * Method: POST  
-* Body   
+* Body:   
 ```java
 {
   "name": name, //群名称
