@@ -1,5 +1,3 @@
-#IM RESTful API
-
 #群组
 
 ##创建群组
