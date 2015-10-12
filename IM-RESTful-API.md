@@ -1,4 +1,4 @@
-Welcome to the im wiki!
+#IM RESTful API
 
 #群组
 
