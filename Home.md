@@ -20,7 +20,7 @@ Welcome to the im wiki!
 ```
 
 ##删除群组
-* _Path:_ /group/{gid}
+* _Path:_ [/group/{gid}]()
 * _Method:_ Delete
 
 
