@@ -9,9 +9,10 @@
 * 500: 服务内部错误
 * 503: 服务不可用
 
-#群组
+#客户端
+##群组
 
-##创建群组
+###创建群组
 * _Path:_ [/groups]()
 * _Method:_ POST
 * _Body:_
@@ -28,7 +29,7 @@
 }
 ```
 
-##获取群列表
+###获取群列表
 * _Path:_ [/groups]()
 * _Method:_ GET
 * _Result:_
@@ -40,11 +41,11 @@
 }]
 ```
 
-##删除群组
-* _Path:_ [/groups/{gid}]()
+###删除群组
+* _Path:_ [uid/{uid}/groups/{gid}]()
 * _Method:_ Delete
 
-##查询群资料
+###查询群资料
 * _Path:_ [/groups/{gid1, gid2 ...}]()
 * _Method:_ GET
 * _Result:_
@@ -56,7 +57,7 @@
 }]
 ```
 
-##修改群资料
+###修改群资料
 * _Path:_ [/groups/{gid}]()
 * _Method:_ PATCH
 * _Body:_
@@ -67,7 +68,7 @@
 }
 ```
 
-##查询群成员列表
+###查询群成员列表
 * _Path:_ [/groups/{gid}/members?offset=0&limit=10]()
 * _Method:_ GET
 * _Result:_
@@ -78,26 +79,47 @@
 }]
 ```
 
-##添加群成员/邀请加入/同意申请加入
+###添加群成员/邀请加入/同意申请加入
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PUT
 * _Result:_ `200:添加成功 202:等待用户接受邀请`
 
-##申请加入群/接受邀请加入群
+###申请加入群/接受邀请加入群
 * _Path:_ [/groups/{gid}]()
 * _Method:_ PUT
 * _Result:_ `200:加入成功 202:等待管理员同意申请`
 
-##删除群成员
+###删除群成员
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ DELETE
 
-##设置群成员权限
+###设置群成员权限
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PATCH
 * _Body:_
 ```java
 {
   "role": 1, // 0 普通成员 1 管理员 2 群主
+}
+```
+
+
+#服务端
+
+##群组
+###创建群组
+* _Path:_ [/uid/{uid}/groups]()
+* _Method:_ POST
+* _Body:_
+```java
+{
+  "name": "群名称",
+  "desc": "群描述"
+}
+```
+* _Result:_
+```java
+{
+  "gid": 123, // 群id
 }
 ```
