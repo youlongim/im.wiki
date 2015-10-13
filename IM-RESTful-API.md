@@ -17,6 +17,10 @@
 }
 ```
 
+##删除群组
+* _Path:_ [/group/{gid}]()
+* _Method:_ Delete
+
 ##查询群资料
 * _Path:_ [/group/{gid1, gid2 ...}]()
 * _Method:_ GET
@@ -29,11 +33,6 @@
 }]
 ```
 
-##删除群组
-* _Path:_ [/group/{gid}]()
-* _Method:_ Delete
-
-
 ##修改群资料
 * _Path:_ [/group/{gid}]()
 * _Method:_ PATCH
@@ -41,11 +40,12 @@
 ```java
 {
   "name": "群名称",
-  "desc": "群描述"
+  "desc": "群描述",
+  "owner": 123,  // (optional) 转让群主
 }
 ```
 
-##查询群成员
+##查询群成员列表
 * _Path:_ [/group/{gid}/member]()
 * _Method:_ GET
 * _Result:_
@@ -64,4 +64,12 @@
 * _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
 * _Method:_ DELETE
 
-
+##设置群成员权限
+* _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Method:_ PATCH
+* _Body:_
+```java
+{
+  "role": 1, // 0 普通成员 1 管理员 2 群主
+}
+```
