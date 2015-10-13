@@ -10,7 +10,7 @@
   "desc": "群描述"
 }
 ```
-* _Response:_
+* _Result:_
 ```java
 {
   "gid": 123, // 群id
@@ -20,7 +20,7 @@
 ##查询群资料
 * _Path:_ [/group/{gid1, gid2 ...}]()
 * _Method:_ GET
-* _Response:_
+* _Result:_
 ```java
 [{
   "gid": 123,
@@ -44,4 +44,13 @@
   "desc": "群描述"
 }
 ```
+
+##添加群成员
+* _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Method:_ PUT
+
+##删除群成员
+* _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Method:_ DELETE
+
 
