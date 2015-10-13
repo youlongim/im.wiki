@@ -6,15 +6,27 @@
 * _Body:_
 ```java
 {
-  "name": name, //群名称
-  "desc": desc, //群描述
+  "name": "群名称",
+  "desc": "群描述"
 }
 ```
 * _Response:_
 ```java
 {
-  "gid": gid, // 群id
+  "gid": 123, // 群id
 }
+```
+
+##查询群资料
+* _Path:_ [/group/{gid1, gid2 ...}]()
+* _Method:_ GET
+* _Response:_
+```java
+[{
+  "gid": 123,
+  "name": "群名称",
+  "desc": "群描述"
+}]
 ```
 
 ##删除群组
@@ -22,5 +34,14 @@
 * _Method:_ Delete
 
 
+##修改群资料
+* _Path:_ [/group/{gid}]()
+* _Method:_ PATCH
+* _Body:_
+```java
+{
+  "name": "群名称",
+  "desc": "群描述"
+}
+```
 
-    
