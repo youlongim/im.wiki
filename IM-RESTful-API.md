@@ -139,7 +139,8 @@
 
 
 ##消息
-* _Path:_ [/message/{uid}/{ctype}/{cid}]() // ctype: 0 个人, 1 群组
+###发送消息
+* _Path:_ [/users/{uid}/contacts/{ctype}/{cid}/message/]() // ctype: 0 个人, 1 群组
 * _Method:_ POST
 * _Body:_
 ```java
