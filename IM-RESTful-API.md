@@ -81,12 +81,12 @@
 ##添加群成员/邀请加入/同意申请加入
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PUT
-* _Result:_ 200:添加成功 202:等待用户接受邀请
+* _Result:_ `200:添加成功 202:等待用户接受邀请`
 
 ##申请加入群/接受邀请加入群
 * _Path:_ [/groups/{gid}/members]()
 * _Method:_ PUT
-* _Result:_ 200:加入成功 202:等待管理员同意申请
+* _Result:_ `200:加入成功 202:等待管理员同意申请`
 
 ##删除群成员
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
