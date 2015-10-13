@@ -42,7 +42,7 @@
 ```
 
 ###删除群组
-* _Path:_ [uid/{uid}/groups/{gid}]()
+* _Path:_ [/groups/{gid}]()
 * _Method:_ Delete
 
 ###查询群资料
@@ -108,7 +108,7 @@
 
 ##群组
 ###创建群组
-* _Path:_ [/uid/{uid}/groups]()
+* _Path:_ [/user/{uid}/groups]()
 * _Method:_ POST
 * _Body:_
 ```java
@@ -123,3 +123,15 @@
   "gid": 123, // 群id
 }
 ```
+
+###删除群组
+* _Path:_ [/user/{uid}/groups/{gid}]()
+* _Method:_ Delete
+
+###添加群成员
+* _Path:_ [/user/{uid}/groups/{gid}/members/{uid1,uid2 ...}]()
+* _Method:_ PUT
+
+###删除群成员
+* _Path:_ [/user/{uid}/groups/{gid}/members/{uid1,uid2 ...}]()
+* _Method:_ DELETE
