@@ -140,7 +140,7 @@
 
 ##消息
 ###发送消息
-* _Path:_ [/users/{uid}/contacts/{ctype}/{cid}/message/]() // ctype: 0 个人, 1 群组
+* _Path:_ [/users/{uid}/contacts/{ctype}/{cid}/message/]()  (ctype: 0 个人, 1 群组)
 * _Method:_ POST
 * _Body:_
 ```java
