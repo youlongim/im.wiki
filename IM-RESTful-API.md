@@ -84,7 +84,7 @@
 * _Result:_ `200:添加成功 202:等待用户接受邀请`
 
 ##申请加入群/接受邀请加入群
-* _Path:_ [/groups/{gid}/members]()
+* _Path:_ [/groups/{gid}]()
 * _Method:_ PUT
 * _Result:_ `200:加入成功 202:等待管理员同意申请`
 
