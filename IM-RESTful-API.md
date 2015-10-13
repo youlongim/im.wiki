@@ -136,3 +136,21 @@
 ###删除群成员
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ DELETE
+
+
+##消息
+* _Path:_ [/message/{uid}/{ctype}/{cid}]() // ctype: 0 个人, 1 群组
+* _Method:_ POST
+* _Body:_
+```java
+{
+  "content_type": "消息内容类型", // (optional)
+  "content": "消息内容", // (optional)
+}
+```
+* _Result:_
+```java
+{
+  "msgid": 123, // 消息id
+}
+```
