@@ -19,7 +19,7 @@
 ```java
 {
   "name": "群名称",
-  "desc": "群描述"
+  "desc": "群描述"  // (optional)
 }
 ```
 * _Result:_
@@ -63,8 +63,8 @@
 * _Body:_
 ```java
 {
-  "name": "群名称",
-  "desc": "群描述"
+  "name": "群名称", // (optional)
+  "desc": "群描述"  // (optional)
 }
 ```
 
@@ -108,13 +108,14 @@
 
 ##群组
 ###创建群组
-* _Path:_ [/user/{uid}/groups]()
+* _Path:_ [/groups]()
 * _Method:_ POST
 * _Body:_
 ```java
 {
-  "name": "群名称",
-  "desc": "群描述"
+  "owner": 123,
+  "name": "群名称", // (optional)
+  "desc": "群描述", // (optional)
 }
 ```
 * _Result:_
@@ -125,13 +126,13 @@
 ```
 
 ###删除群组
-* _Path:_ [/user/{uid}/groups/{gid}]()
+* _Path:_ [/groups/{gid}]()
 * _Method:_ Delete
 
 ###添加群成员
-* _Path:_ [/user/{uid}/groups/{gid}/members/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PUT
 
 ###删除群成员
-* _Path:_ [/user/{uid}/groups/{gid}/members/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ DELETE
