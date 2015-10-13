@@ -12,7 +12,7 @@
 #群组
 
 ##创建群组
-* _Path:_ [/group]()
+* _Path:_ [/groups]()
 * _Method:_ POST
 * _Body:_
 ```java
@@ -29,7 +29,7 @@
 ```
 
 ##获取群列表
-* _Path:_ [/group]()
+* _Path:_ [/groups]()
 * _Method:_ GET
 * _Result:_
 ```java
@@ -41,11 +41,11 @@
 ```
 
 ##删除群组
-* _Path:_ [/group/{gid}]()
+* _Path:_ [/groups/{gid}]()
 * _Method:_ Delete
 
 ##查询群资料
-* _Path:_ [/group/{gid1, gid2 ...}]()
+* _Path:_ [/groups/{gid1, gid2 ...}]()
 * _Method:_ GET
 * _Result:_
 ```java
@@ -57,7 +57,7 @@
 ```
 
 ##修改群资料
-* _Path:_ [/group/{gid}]()
+* _Path:_ [/groups/{gid}]()
 * _Method:_ PATCH
 * _Body:_
 ```java
@@ -68,7 +68,7 @@
 ```
 
 ##查询群成员列表
-* _Path:_ [/group/{gid}/member?offset=0&limit=10]()
+* _Path:_ [/groups/{gid}/members?offset=0&limit=10]()
 * _Method:_ GET
 * _Result:_
 ```java
@@ -79,19 +79,19 @@
 ```
 
 ##添加群成员/邀请加入/同意申请加入
-* _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PUT
 
 ##申请加入群/接受邀请加入群
-* _Path:_ [/group/{gid}/member]()
+* _Path:_ [/groups/{gid}/members]()
 * _Method:_ PUT
 
 ##删除群成员
-* _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ DELETE
 
 ##设置群成员权限
-* _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PATCH
 * _Body:_
 ```java
