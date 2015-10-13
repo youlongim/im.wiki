@@ -78,8 +78,12 @@
 }]
 ```
 
-##添加群成员
+##添加群成员/邀请加入/同意申请加入
 * _Path:_ [/group/{gid}/member/{uid1,uid2 ...}]()
+* _Method:_ PUT
+
+##申请加入群/接受邀请加入群
+* _Path:_ [/group/{gid}/member]()
 * _Method:_ PUT
 
 ##删除群成员
