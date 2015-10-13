@@ -45,7 +45,7 @@
 ```
 
 ##查询群成员列表
-* _Path:_ [/group/{gid}/member]()
+* _Path:_ [/group/{gid}/member?offset=0&limit=10]()
 * _Method:_ GET
 * _Result:_
 ```java
