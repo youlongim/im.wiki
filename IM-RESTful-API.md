@@ -10,6 +10,36 @@
 * 503: 服务不可用
 
 #服务端
+##用户
+###创建用户
+* _Path:_ [/users]()
+* _Method:_ POST
+* _Body:_
+```java
+{
+  "nickname": "昵称", // (optional)
+  "avatar": "", // (optional)
+}
+```
+* _Result:_
+```java
+{
+  "uid": 123, // 用户id
+}
+```
+
+##好友
+###查询好友列表
+* _Path:_ [/friends]()
+* _Method:_ GET
+* _Result:_
+```java
+[{
+  "uid": 123, // 用户id
+  "nickname": "昵称"
+}]
+```
+
 
 ##群组
 ###创建群组
