@@ -1,3 +1,37 @@
+##消息格式
+```java
+// 操作方式
+enum OP {
+  OP_NOOP             = 0;
+  OP_REQUEST          = 1;  // 请求
+  OP_RESPONSE         = 2;  // 响应
+  OP_HEARTBEAT        = 3;
+}
+
+enum Errors {
+  EC_PARSE_ERROR       = -1;
+  EC_INVALID_REQUEST   = -2;
+  EC_METHOD_NOT_FOUND  = -3;
+  EC_INVALID_PARAMS    = -4;
+  EC_INTERNAL_ERROR    = -5;
+  EC_NO_PERMISSION     = -6;
+  EC_REQUEST_TIMEOUT   = -7;
+  EC_APPLICATION_ERROR = -8;
+  EC_TRANSPORT_ERROR   = -9;
+}
+
+message Body {
+  required OP       operator            = 1;
+  optional sint32   cmd_id              = 2;
+  optional uint32   seq                 = 3;
+  optional uint32   expired_msec        = 4;
+  optional bytes    data                = 10;
+  optional sint32   err_code            = 20;
+  optional string   err_msg             = 21;
+  optional uint64   timestamp           = 22;
+}
+```
+
 ##Auth Server
 ###CmdID
 ```java
