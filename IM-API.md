@@ -34,9 +34,10 @@ enum CmdID {
 ###登录
 ```java
 message LoginRequest {
-	required uint64   uid                 = 1;
-	required uint64   point_id            = 2;
-	required string   response_code       = 3;  // 由IM session 和 nonce HMAC_MD5计算
+	required uint64   tenant_id           = 1;
+	required uint64   uid                 = 2;
+	required uint64   point_id            = 3;
+	required string   response_code       = 4;  // 由IM session 和 nonce HMAC_MD5计算
 
 }
 message LoginResponse {
