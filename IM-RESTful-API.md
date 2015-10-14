@@ -11,9 +11,11 @@
 
 #服务端
 ##Header
+```
 Content-Type:application/json
-TenantID:123
+Tenant-ID:123
 AppKey:
+```
 
 ##用户
 ###创建用户
@@ -125,8 +127,8 @@ AppKey:
 ```
 
 #客户端
+##Header
 ##群组
-
 ###创建群组
 * _Path:_ [/groups]()
 * _Method:_ POST
