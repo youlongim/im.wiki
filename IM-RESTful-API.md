@@ -49,6 +49,17 @@
 * _Path:_ [/users/{uid}/friends/{uid1, uid2...}]()
 * _Method:_ DELETE
 
+###查询黑名单列表
+* _Path:_ [/users/{uid}/blacklists]()
+* _Method:_ GET
+* _Result:_
+```java
+[{
+  "uid": 123, // 用户id
+  "nickname": "昵称"
+}]
+```
+
 ###添加黑名单
 * _Path:_ [/users/{uid}/blacklists/{uid1, uid2}]()
 * _Method:_ PUT
