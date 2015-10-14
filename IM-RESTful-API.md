@@ -30,7 +30,7 @@
 
 ##好友
 ###查询好友列表
-* _Path:_ [/friends]()
+* _Path:_ [/users/{uid}/friends]()
 * _Method:_ GET
 * _Result:_
 ```java
@@ -40,6 +40,22 @@
 }]
 ```
 
+###添加好友
+* _Path:_ [/users/{uid}/friends/{uid}]()
+* _Method:_ PUT
+* _Result:_ 200 添加成功，202 等待同意 403 拒绝
+
+###删除好友
+* _Path:_ [/users/{uid}/friends/{uid1, uid2...}]()
+* _Method:_ DELETE
+
+###添加黑名单
+* _Path:_ [/users/{uid}/blacklists/{uid1, uid2}]()
+* _Method:_ PUT
+
+###移除黑名单
+* _Path:_ [/users/{uid}/blacklists/{uid1, uid2}]()
+* _Method:_ PUT
 
 ##群组
 ###创建群组
