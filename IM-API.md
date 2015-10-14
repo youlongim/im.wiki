@@ -9,8 +9,9 @@ enum CmdID {
 ###验证
 ```java
 message AuthRequest {
-	required string   username            = 1;
-	required string   pwd                 = 2;
+	required uint64   tenant_id           = 1;
+	required string   username            = 2;
+	required string   pwd                 = 3;
 }
 message AuthResponse {
 	required uint64   uid                 = 1;  // 用户id
