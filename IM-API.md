@@ -86,6 +86,7 @@ message ChatMsg {
 ```
 
 ###读取聊天消息
+```java
 message LoadChatRequest {
   required uint32   ctype             = 1;
   required uint64   cid               = 2;
@@ -96,8 +97,10 @@ message LoadChatRequest {
 message LoadChatResponse {
   repeated ChatMsg  msgs              = 1;
 }
+```
 
 ###设置消息已读
+```java
 message SetReadRequest {
   required uint32   ctype             = 1;
   required uint64   cid               = 2;
@@ -105,6 +108,7 @@ message SetReadRequest {
 }
 message SetReadResponse {
 }
+```
 
 ###获取最近联系人
 ```java
@@ -135,6 +139,7 @@ message ChatMsgArrivedNotification {
 ```
 
 ###发送单聊消息
+```java
 message ChatRequest {
   required uint64   cuid              = 2;
   optional string   content_type      = 10;
@@ -143,6 +148,7 @@ message ChatRequest {
 message ChatResponse {
   required uint64   msg_id            = 1;
 }
+```
 
 ###发送群聊消息
 ```java
