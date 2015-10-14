@@ -85,7 +85,8 @@ message ChatMsg {
 }
 ```
 
-###读取聊天消息 (读取从start_msg_id到end_msg_id最近的max_count条)
+###读取聊天消息
+读取从start_msg_id到end_msg_id最近的max_count条
 ```java
 message LoadChatRequest {
   required uint32   ctype             = 1; // 联系人(用户/群)类型
@@ -99,7 +100,8 @@ message LoadChatResponse {
 }
 ```
 
-###设置消息已读 (msg_id前的消息都会被设为已读)
+###设置消息已读 
+msg_id前的消息都会被设为已读
 ```java
 message SetReadRequest {
   required uint32   ctype             = 1; // 联系人(用户/群)类型
