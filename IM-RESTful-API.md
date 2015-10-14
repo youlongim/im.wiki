@@ -10,6 +10,11 @@
 * 503: 服务不可用
 
 #服务端
+##Header
+Content-Type:application/json
+TenantID:123
+AppKey:
+
 ##用户
 ###创建用户
 * _Path:_ [/users]()
@@ -212,5 +217,4 @@
   "role": 1, // 0 普通成员 1 管理员 2 群主
 }
 ```
-
 
