@@ -1,4 +1,4 @@
-##消息格式
+#消息格式
 ```java
 // 操作方式
 enum OP {
@@ -31,6 +31,8 @@ message Body {
   optional uint64   timestamp           = 22;
 }
 ```
+
+#客户端接口
 
 ##Auth Server
 ###CmdID
