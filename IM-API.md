@@ -9,14 +9,14 @@ enum CmdID {
 ###验证
 ```java
 message AuthRequest {
-		required string   username            = 1;
-		required string   pwd                 = 2;
+	required string   username            = 1;
+	required string   pwd                 = 2;
 }
 message AuthResponse {
-		required uint64   uid                 = 1;  // 用户id
-		required uint64   point_id            = 2;  // 登录点id
-		required string   session             = 3;  // IM session
-		required string   access_addr         = 4;  // 接入地址
+	required uint64   uid                 = 1;  // 用户id
+	required uint64   point_id            = 2;  // 登录点id
+	required string   session             = 3;  // IM session
+	required string   access_addr         = 4;  // 接入地址
 }
 ```
 
@@ -24,9 +24,9 @@ message AuthResponse {
 ###CmdID
 ```java
 enum CmdID {
-		CmdID_Login = 0x1001;     // 登录
-		CmdID_Logout = 0x1002;    // 退出
-		CmdID_GetNonce = 0x1003;  // 获取随机数
+	CmdID_Login = 0x1001;     // 登录
+	CmdID_Logout = 0x1002;    // 退出
+	CmdID_GetNonce = 0x1003;  // 获取随机数
 }
 ```
 
@@ -47,7 +47,7 @@ message LoginResponse {
 message GetNonceRequest {
 }
 message GetNonceResponse {
-		required string   nonce               = 1;
+	required string   nonce               = 1;
 }
 ```
 
@@ -63,7 +63,7 @@ message LogoutResponse {
 ###CmdID
 ```java
 enum CmdID {
-		CmdID_GetRecentContacts   = 0x10001;  // 获取最近联系人
+	CmdID_GetRecentContacts   = 0x10001;  // 获取最近联系人
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
 	CmdID_MsgArrived          = -0x10001; // 消息到达通知
