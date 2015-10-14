@@ -5,7 +5,7 @@ enum OP {
   OP_NOOP             = 0;
   OP_REQUEST          = 1;  // 请求
   OP_RESPONSE         = 2;  // 响应
-  OP_HEARTBEAT        = 3;
+  OP_HEARTBEAT        = 3;  // 收到心跳包，需要返回OP_NOOP
 }
 
 enum Errors {
