@@ -112,7 +112,8 @@ message SetReadResponse {
 }
 ```
 
-###获取最近联系人 (个人，不包括群)
+###获取最近联系人
+个人，不包括群
 ```java
 message GetRecentContactsRequest {
   optional uint64   start_time        = 1; // 开始时间
