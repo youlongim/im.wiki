@@ -13,7 +13,7 @@
 ##Header
 ```
 Content-Type:application/json
-Tenant-ID:123
+Tenant-Id:123
 AppKey:
 ```
 
