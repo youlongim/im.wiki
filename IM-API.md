@@ -74,6 +74,7 @@ message LoginRequest {
 	required uint64   uid                 = 2;
 	required uint64   point_id            = 3;
 	required string   response_code       = 4;  // 由IM session 和 nonce HMAC_MD5计算
+	optional uint32   crypto              = 5;  // 0 不加密，1 用seesion作为key对body采用TEA加密
 
 }
 message LoginResponse {
