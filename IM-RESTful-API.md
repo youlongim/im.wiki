@@ -100,6 +100,17 @@ AppKey:
 * _Path:_ [/groups/{gid}]()
 * _Method:_ Delete
 
+###查询群成员列表
+* _Path:_ [/groups/{gid}/members?offset=0&limit=10]()
+* _Method:_ GET
+* _Result:_
+```java
+[{
+  "uid": 123,
+  "role": 0, // 0 普通成员 1 管理员 2 群主
+}]
+```
+
 ###添加群成员
 * _Path:_ [/groups/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PUT
