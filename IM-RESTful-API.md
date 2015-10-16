@@ -35,6 +35,18 @@ AppKey:
 }
 ```
 
+###登陆用户
+* _Path:_ [/users/{uid}/token]()
+* _Method:_ POST
+* _Result_:_
+```java
+{
+  "access_token": "访问令牌",
+  "access_secret": "",
+  "expires_in": 604800 // 有效期（秒)
+}
+```
+
 ##好友
 ###查询好友列表
 * _Path:_ [/users/{uid}/friends]()
