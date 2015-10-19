@@ -35,7 +35,7 @@ AppKey:
 }
 ```
 
-###登录用户
+###生成token
 * _Path:_ [/users/{uid}/token]()
 * _Method:_ POST
 * _Result_:_
