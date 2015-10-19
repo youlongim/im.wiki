@@ -36,7 +36,7 @@ enum Errors {
 message Body {
   required OP       operator            = 1;
   optional sint32   cmd_id              = 2;
-  optional uint32   seq                 = 3;
+  optional uint32   seq                 = 3; // 序号为0，表示通知，不返回响应结果
   optional uint32   expired_msec        = 4;
   optional bytes    data                = 10;
   optional sint32   err_code            = 20;
