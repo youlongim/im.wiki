@@ -5,6 +5,8 @@ Auth: (TCP) 125.77.22.103:1234
 
 #消息格式
 ```java
+Byte Order: BIG ENDIAN
+
 struct Header {
   uint16_t flag; // 标识 (=1010)
   uint16_t ver;  // 版本 (=0)
