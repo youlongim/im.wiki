@@ -5,6 +5,12 @@ Auth: (TCP) 125.77.22.103:1234
 
 #消息格式
 ```java
+struct Header {
+  uint16_t flag; // 标识 (=1010)
+  uint16_t ver;  // 版本 (=0)
+  uint32_t body_size; // 包体大小
+}
+
 // 操作方式
 enum OP {
   OP_NOOP             = 0;
