@@ -41,7 +41,6 @@ message Body {
   optional bytes    data                = 10;
   optional sint32   err_code            = 20;
   optional string   err_msg             = 21;
-  optional uint64   timestamp           = 22;
 }
 ```
 
