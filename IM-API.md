@@ -204,7 +204,7 @@ message GetRecentContactsResponse {
 
 ###消息到达通知
 ```java
-message ChatMsgArrivedNotification {
+message MsgArrivedNotification {
 	required uint32   ctype             = 1;  // 联系人(用户/群)类型
 	required uint64   cid               = 2;  // 联系人(用户/群)id
 	repeated ChatMsg  msgs              = 10; // 消息
