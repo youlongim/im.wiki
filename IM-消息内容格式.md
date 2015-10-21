@@ -47,3 +47,8 @@ _`attr: src width height`_
 ```xml
 <message type="group removed", gid=123, gtype=1 />
 ```
+
+##加为好友
+```xml
+<message type="friends added", uid=123 />
+```
