@@ -76,8 +76,8 @@ AppKey:
 * _Method:_ DELETE
 ```
 
-
 ##群组
+
 ###创建群组
 * _Path:_ [/groups]()
 * _Method:_ POST
