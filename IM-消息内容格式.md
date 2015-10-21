@@ -13,10 +13,10 @@
 * &lt;br/&gt;
 * &lt;em/&gt;
 * &lt;p/&gt;
+* &lt;strong/&gt;
 _`attr: href style`_
 * &lt;span/&gt;
 _`attr: href style`_
-* &lt;strong/&gt;
 * &lt;a/&gt;
 _`attr: href style`_
 * &lt;img/&gt;
