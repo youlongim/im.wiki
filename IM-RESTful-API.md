@@ -74,7 +74,6 @@ AppKey:
 ###删除好友
 * _Path:_ [/users/{uid}/friends/{uid1, uid2...}]()
 * _Method:_ DELETE
-```
 
 ##群组
 
