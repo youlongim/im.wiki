@@ -135,7 +135,6 @@ enum CmdID {
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
 	CmdID_ChatMsgArrived      = -0x10001; // 聊天消息到达通知
-	CmdID_SysMsgArrived       = -0x10002; // 系统消息到达通知
 	
 	CmdID_Chat                = 0x11001;  // 单聊
 	
