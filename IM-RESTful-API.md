@@ -69,7 +69,6 @@ AppKey:
   "frd_type": 0 // 好友类型 0 普通好友， 1 黑名单
 }
 ```
-* _Result:_ 200 添加成功，202 等待同意，403 拒绝
 
 ###删除好友
 * _Path:_ [/users/{uid}/friends/{uid1, uid2...}]()
