@@ -16,7 +16,9 @@
 * &lt;span/&gt;
 * &lt;strong/&gt;
 * &lt;a/&gt;
+`attr: href style`
 * &lt;img/&gt;
+`attr: src width height`
 
 ##Style
 * background-color
