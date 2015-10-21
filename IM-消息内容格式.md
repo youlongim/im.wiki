@@ -39,11 +39,11 @@ _`attr: src width height`_
 ```xml
 <message type="group dismissed", gid=123, gtype=1 />
 ```
-#被加入群
+##被加入群
 ```xml
 <message type="group added", gid=123, gtype=1 />
 ```
-#被踢出群
+##被踢出群
 ```xml
 <message type="group removed", gid=123, gtype=1 />
 ```
