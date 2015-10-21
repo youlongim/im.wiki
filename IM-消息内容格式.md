@@ -1,6 +1,11 @@
 # Example
 ```xml
-<body>hi!</body>
+<body>
+<p style='font-size:10px'>
+<em>Wow</em>, I&apos;m <span style='color:green'>green</span>
+with <strong>envy</strong>!
+</p>
+</body>
 ```
 
 # 聊天消息内容格式
