@@ -134,7 +134,8 @@ enum CmdID {
 	CmdID_GetRecentContacts   = 0x10001;  // 获取最近联系人
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
-	CmdID_MsgArrived          = -0x10001; // 消息到达通知
+        CmdID_ChatMsgArrived      = -0x10001; // 聊天消息到达通知
+        CmdID_SysMsgArrived       = -0x10002; // 系统消息到达通知
 	
 	CmdID_Chat                = 0x11001;  // 单聊
 	
@@ -203,7 +204,7 @@ message GetRecentContactsResponse {
 
 ###消息到达通知
 ```java
-message MsgArrivedNotification {
+message ChatMsgArrivedNotification {
 	required uint32   ctype             = 1;  // 联系人(用户/群)类型
 	required uint64   cid               = 2;  // 联系人(用户/群)id
 	repeated ChatMsg  msgs              = 10; // 消息
