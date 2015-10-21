@@ -34,11 +34,11 @@ _`attr: src width height`_
 
 ##被加为好友
 ```xml
-<message type="friends added", uid=123 />
+<message type="friend added", uid=123 />
 ```
 ##被删除好友
 ```xml
-<message type="friends removed", uid=123 />
+<message type="friend removed", uid=123 />
 ```
 
 ##群组创建
