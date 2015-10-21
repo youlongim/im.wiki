@@ -32,10 +32,18 @@ _`attr: src width height`_
 
 #系统通知内容格式
 ##群组创建
+```xml
 <message type="group created", gid=123, gtype=1, name="群名称" />
+```
 ##群组解散
+```xml
 <message type="group dismissed", gid=123, gtype=1 />
+```
 #被加入群
+```xml
 <message type="group added", gid=123, gtype=1 />
+```
 #被踢出群
+```xml
 <message type="group removed", gid=123, gtype=1 />
+```
