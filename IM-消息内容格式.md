@@ -29,3 +29,13 @@ _`attr: src width height`_
 * font-size
 * font-style
 * font-weight
+
+#系统通知内容格式
+##群组创建
+<message type="group created", gid=123, gtype=1, name="群名称" />
+##群组解散
+<message type="group dismissed", gid=123, gtype=1 />
+#被加入群
+<message type="group added", gid=123, gtype=1 />
+#被踢出群
+<message type="group removed", gid=123, gtype=1 />
