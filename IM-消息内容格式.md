@@ -31,6 +31,16 @@ _`attr: src width height`_
 * font-weight
 
 #系统通知内容格式
+
+##被加为好友
+```xml
+<message type="friends added", uid=123 />
+```
+##被删除好友
+```xml
+<message type="friends removed", uid=123 />
+```
+
 ##群组创建
 ```xml
 <message type="group created", gid=123, gtype=1, name="群名称" />
@@ -48,7 +58,3 @@ _`attr: src width height`_
 <message type="group removed", gid=123, gtype=1 />
 ```
 
-##加为好友
-```xml
-<message type="friends added", uid=123 />
-```
