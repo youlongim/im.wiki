@@ -13,12 +13,14 @@
 * &lt;br/&gt;
 * &lt;em/&gt;
 * &lt;p/&gt;
+_`attr: href style`_
 * &lt;span/&gt;
+_`attr: href style`_
 * &lt;strong/&gt;
 * &lt;a/&gt;
-`attr: href style`
+_`attr: href style`_
 * &lt;img/&gt;
-`attr: src width height`
+_`attr: src width height`_
 
 ##Style
 * background-color
