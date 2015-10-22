@@ -34,27 +34,27 @@ _`attr: src width height`_
 
 ##被加为好友
 ```xml
-<message type="friend added", uid=123 />
+<message type="friend added"><user id=123 /></message>
 ```
 ##被删除好友
 ```xml
-<message type="friend removed", uid=123 />
+<message type="friend removed"><user id=123 /></message>
 ```
 
 ##群组创建
 ```xml
-<message type="group created", gid=123, gtype=1, name="群名称" />
+<message type="group created"><group id=123, type=1, name="群名称" /></message>
 ```
 ##群组解散
 ```xml
-<message type="group dismissed", gid=123, gtype=1 />
+<message type="group dismissed"><group id=123, type=1 /></message>
 ```
 ##被加入群
 ```xml
-<message type="group added", gid=123, gtype=1 />
+<message type="group added"><group id=123, type=1 /></message>
 ```
 ##被踢出群
 ```xml
-<message type="group removed", gid=123, gtype=1 />
+<message type="group removed"><group id=123, type=1 /></message>
 ```
 
