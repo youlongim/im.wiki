@@ -55,7 +55,6 @@ AppKey:
 ```java
 [{
   "uid": 123, // 用户id
-  "nickname": "昵称",
   "frd_type": 0 // 好友类型 0 普通好友， 1 黑名单
 }]
 ```
