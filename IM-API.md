@@ -140,10 +140,20 @@ enum CmdID {
 	
 	CmdID_GroupChat           = 0x12001;  // 群聊
 }
+
 enum CType {
-	CTYPE_USER    = 0;  // 单聊
-	CTYPE_GROUP   = 1;  // 群聊
+  option allow_alias = true;
+
+  // 单聊
+  CTYPE_USER        = 0;        // 用户
+  CTYPE_SYSTEM      = 1;        // 系统消息
+
+  // 群聊
+  CTYPE_MULTI_MASK  = 0x1000;
+  CTYPE_GROUP       = 0x1000;   // 普通群组
+  CTYPE_CHATROOM    = 0x1001;   // 聊天室
 }
+
 message ChatMsg {
 	optional uint64   sender_uid        = 1;  // 发送方uid
 	optional uint64   sender_point_id   = 2;  // 发送方登录点id
