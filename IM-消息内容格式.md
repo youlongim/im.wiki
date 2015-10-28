@@ -43,15 +43,15 @@ _`attr: src width height`_
 
 ##群组创建
 ```xml
-<message type="group created"><group id=123, type=1, name="群名称" /></message>
+<message type="group created"><group id=123, type=4096, name="群名称" /></message>
 ```
 ##群组解散
 ```xml
-<message type="group dismissed"><group id=123, type=1 /></message>
+<message type="group dismissed"><group id=123, type=4096 /></message>
 ```
 ##被加入群
 ```xml
-<message type="group added"><group id=123, type=1 /></message>
+<message type="group added"><group id=123, type=4096 /></message>
 ```
 ##被踢出群
 ```xml
