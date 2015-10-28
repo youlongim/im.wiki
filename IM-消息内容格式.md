@@ -55,6 +55,6 @@ _`attr: src width height`_
 ```
 ##被踢出群
 ```xml
-<message type="group removed"><group id=123, type=1 /></message>
+<message type="group removed"><group id=123, type=4096 /></message>
 ```
 
