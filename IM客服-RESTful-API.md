@@ -59,7 +59,7 @@ AppKey:
 ```
 
 ###查看客服信息
-* _Path:_ [/cs/{cspid}/]()
+* _Path:_ [/cs/{cspid}]()
 * _Method:_ GET
 * _Result:_
 ```java
@@ -85,3 +85,15 @@ AppKey:
 ###删除客服
 * _Path:_ [/cs/{cspid1, cspid2...}]()
 * _Method:_ DELETE
+
+###查看客服列表
+* _Path:_ [/cs]()
+* _Method:_ GET
+* _Result:_
+```java
+[{
+  "cspid": 123,
+  "nick_name": "昵称",
+  "role": 0
+}]
+```
