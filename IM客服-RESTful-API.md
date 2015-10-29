@@ -59,7 +59,7 @@ AppKey:
 ```
 
 ###查看客服信息
-* _Path:_ [/cs/staffs/{staff_id}]()
+* _Path:_ [/cs/staffs/{id}]()
 * _Method:_ GET
 * _Result:_
 ```java
