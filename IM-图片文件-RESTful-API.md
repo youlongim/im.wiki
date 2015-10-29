@@ -12,11 +12,12 @@
 * 503: 服务不可用
 
 ##Header
-
+```
 Content-Type:application/json
 Tenant-Id:123
 Access-Token: 访问令牌
 Sign: 签名验证
+```
 
 ###上传图片
 * _Path:_ [/img/{image md5}]()
