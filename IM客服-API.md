@@ -49,7 +49,7 @@ message GetConsultingListRequest {
     optional uint32   consulting_type                = 4; // 咨询类型
     optional uint64   staff_id                       = 5; // 客服id
     optional uint32   max_count                      = 6; // 最大条数
-    optional unit64   consult_id                     = 7; // 最后一条的咨询id
+    optional uint64   consult_id                     = 7; // 最后一条的咨询id
 
     
 }
@@ -58,7 +58,7 @@ message GetConsultingListResponse {
          required uint64   uid                       = 1;  // 用户id
          required uint64   staff_id                  = 2;  // 客服id
          required uint64   consulting_time           = 3;  // 咨询时间
-         required unit64   consult_id                = 4; // 咨询id
+         required uint64   consult_id                = 4; // 咨询id
     }
     repeated Consulting Consultings                        = 1;
 }
