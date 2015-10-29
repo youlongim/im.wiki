@@ -19,6 +19,16 @@ AppKey:
 ```
 
 ##设置
+###查看自动消息
+* _Path:_ [/cs/set]()
+* _Method:_ GET
+* _Result:_
+```java
+{
+  "automsgset": "自动消息设置"
+}
+```
+
 ###修改自动消息
 * _Path:_ [/cs/set]()
 * _Method:_ PUT
