@@ -13,7 +13,6 @@
 
 ##Header
 ```
-Content-Type:application/json
 Tenant-Id:123
 Access-Token: 访问令牌
 Sign: 签名验证
