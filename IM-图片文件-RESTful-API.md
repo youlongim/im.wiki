@@ -19,11 +19,12 @@ Sign: 签名验证
 ```
 
 ###上传图片
-* _Path:_ [/img/{image md5}]()
+* _Path:_ [/img/{image file md5 value}]()
 * _Method:_ PUT
 
 
-
-
+###获取图片 
+* _Path:_ [/img/{image file md5 value}]()
+* _Method:_ GET
 
 
