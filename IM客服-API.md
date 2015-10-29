@@ -89,7 +89,7 @@ message  TransferCSResponse {
 ###获取咨询列表
 ```java
 message ConsultingListRequest {
-    required uint32   status                         =1; //咨询状态
+    required uint32   status                         = 1; //咨询状态
     optional uint64   start_time                     = 2; // 开始时间
     optional uint64   end_time                       = 3; // 结束时间
     optional uint32   consulting_type                = 4; // 咨询类型
@@ -114,13 +114,13 @@ message  ConsultingListResponse {
 message NotificationCS{
          required uint64   uid                       = 1;  // 用户id
          required uint64   csid                      = 2;  //被通知的客服id
-         required uint32   status                    =3; //咨询状态
+         required uint32   status                    = 3; //咨询状态
 }
 ```
 ###通知用户
 ```java
 message NotificationCS{
-         required uint32   status                    =1; //咨询状态
+         required uint32   status                    = 1; //咨询状态
 }
 ```
 
