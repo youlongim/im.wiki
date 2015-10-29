@@ -21,7 +21,11 @@ Sign: 签名验证
 ###上传图片
 * _Path:_ [/img/{image file md5 value}]()
 * _Method:_ PUT
-
+* _Result_:_
+```java
+{
+  "md5": "md5值"
+}
 
 ###获取图片 
 * _Path:_ [/img/{image file md5 value}]()
