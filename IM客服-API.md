@@ -35,7 +35,7 @@ message CloseCSResponse {
 ```java
 message TransferCSRequest {
     required uint64   uid                     = 1;  // 用户id
-    required uint64   csid                    = 2;  // 转接给的 客服id
+    required uint64   staff_id                = 2;  // 转接给的 客服id
 }
 message TransferCSResponse {
 }
@@ -56,8 +56,9 @@ message GetConsultingListRequest {
 message GetConsultingListResponse {
     message Consulting {
          required uint64   uid                       = 1;  // 用户id
-         required uint64   csid                      = 2;  // 客服id
+         required uint64   staff_id                  = 2;  // 客服id
          required uint64   consulting_time           = 3;  // 咨询时间
+         required unit64   consult_id                = 4; // 咨询id
     }
     repeated Consulting Consultings                        = 1;
 }
