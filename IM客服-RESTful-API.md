@@ -71,12 +71,6 @@ AppKey:
   "access_max": 10, // (optional) 最大接入数
 }
 ```
-* _Result:_
-```java
-{
-  "cspid": 123 // 客服人员id
-}
-```
 
 ###删除客服
 * _Path:_ [/cs/{cspid1, cspid2...}]()
