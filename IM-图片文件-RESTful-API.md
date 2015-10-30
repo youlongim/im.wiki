@@ -20,7 +20,7 @@ Sign: 签名验证
 
 ###上传图片
 * _Path:_ [/picture/{image file md5 value}]()
-* _Content_Type:_ [image/jpeg]()
+* _Content-Type:_ [image/jpeg]()
 * _Content-Length_: 1234
 * _Method:_ PUT
 * _Body:_ [bytes of object data]
