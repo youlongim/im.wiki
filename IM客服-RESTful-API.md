@@ -73,7 +73,7 @@ AppKey:
 
 ###修改客服
 * _Path:_ [/cs/staffs/{id}]()
-* _Method:_ PATCH
+* _Method:_ PUT
 * _Body:_
 ```java
 {
