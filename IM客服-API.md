@@ -30,7 +30,7 @@ message InviteCSResponse {
 
 message CloseCSRequest {
     required uint64   uid                     = 1;  // 用户id
-    required uint64   staff_id                = 2;  // 转接给的 客服id
+    required uint64   staff_id                = 2;  // 客服id
     required uint32   consulting_type          = 3;  //咨询类型
 }
 message CloseCSResponse {
