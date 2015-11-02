@@ -134,7 +134,7 @@ enum CmdID {
 	CmdID_GetRecentContacts   = 0x10001;  // 获取最近联系人
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
-        CmdID_Group_Chat_Status   = 0x10004;  // 获取群的消息读写情况
+      CmdID_Group_Chat_Status   = 0x10004;  // 获取群的消息读写情况
 	CmdID_ChatMsgArrived      = -0x10001; // 聊天消息到达通知
 	
 	CmdID_Chat                = 0x11001;  // 单聊
