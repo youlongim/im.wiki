@@ -134,6 +134,7 @@ enum CmdID {
 	CmdID_GetRecentContacts   = 0x10001;  // 获取最近联系人
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
+        CmdID_Group_Chat_Status   = 0x10004;  // 获取群的消息读写情况
 	CmdID_ChatMsgArrived      = -0x10001; // 聊天消息到达通知
 	
 	CmdID_Chat                = 0x11001;  // 单聊
@@ -242,5 +243,19 @@ message GroupChatRequest {
 }
 message GroupChatResponse {
 	required uint64   msg_id            = 1; // 消息id
+}
+```
+
+###获取群的消息读写情况
+```java
+message GroupChatStatusRequest{
+}
+message GroupChatStatusResponse{
+   message groupStatus {
+      required uint64   cid               = 1; //群id
+      required uint64   acked_msg_id      = 2; //已读消息id
+      required uint64   last_msg_id       = 3; //最后消息id
+    }
+    repeated  Contact groupStatusList          = 1;
 }
 ```
