@@ -13,6 +13,10 @@ enum Status{
   STATUS_OPENED       = 1;        // 会话中
   STATUS_CLOSED       = 2;        // 会话结束
 }
+enum  role{
+  ROLE_USER           = 0;        //用户
+  ROLE_CS             = 1;        //客服
+}
 
 ```
 
