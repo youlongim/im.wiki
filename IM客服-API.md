@@ -27,6 +27,7 @@ message InviteCSResponse {
 ```java
 message CloseCSRequest {
     required uint32   consulting_type          = 1;  //咨询类型
+    required uint32   role                     = 2;  //谁触发关闭 0代表用户  1代表客服
 }
 message CloseCSResponse {
 }
