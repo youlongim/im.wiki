@@ -251,11 +251,11 @@ message GroupChatResponse {
 message GroupChatStatusRequest{
 }
 message GroupChatStatusResponse{
-   message groupStatus {
+   message GroupStatus {
       required uint64   cid               = 1; //群id
       required uint64   acked_msg_id      = 2; //已读消息id
       required uint64   last_msg_id       = 3; //最后消息id
     }
-    repeated  Contact groupStatusList          = 1;
+    repeated  GroupStatus groupStatusList          = 1;
 }
 ```
