@@ -246,17 +246,17 @@ message GroupChatResponse {
 }
 ```
 
-###获取多人聊天消息读情况
+###获取多人会话（群组、讨论组等）状态
 ```java
-message MultiChatStatusRequest{
+message GetMultiChatStatusRequest{
 }
-message MultiChatStatusResponse{
-   message MultiChatStatus {
-      required uint64   cid               = 1;
-      required uint32   ctype             = 2;
-      required uint64   acked_msg_id      = 3;
-      required uint64   last_msg_id       = 4;
+message GetMultiChatStatusResponse{
+   message Status {
+      required uint32   ctype             = 1;
+      required uint64   cid               = 2;
+      required uint64   acked_msg_id      = 3; // 已读的消息id
+      required uint64   last_msg_id       = 4; // 最后的消息id
     }
-    repeated  MultiChatStatus multiChatStatusList          = 1;
+    repeated Status status       = 1;
 }
 ```
