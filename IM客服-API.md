@@ -7,7 +7,7 @@ enum CmdID {
  CmdID_TransferCS                 = 0x30003; // 客服转接  
  CmdID_GetConsultingList          = 0x30004; // 获取历史咨询列表
  CmdID_GetPengdingList            = 0x30005; // 获取待接入列表
- CmdID_GetSessionList             = 0x30006; // 获取会话中列表
+ CmdID_GetSessionList             = 0x30006; // 获取客服会话中列表
  CmdID_CSConfiguration            = 0x30007; // 客服配置
 }
 
@@ -79,7 +79,7 @@ message GetPengdingListResponse {
     repeated Pengding pengdings                        = 1;
 }
 ```
-###获取会话中列表
+###获取客服会话中列表
 ```java
 message GetSessionListRequest {
 }
