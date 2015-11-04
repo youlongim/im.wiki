@@ -121,7 +121,7 @@ AppKey:
 
 ##消息
 ###发送消息
-* _Path:_ [/users/{uid}/contacts/{ctype}/{cid}/message/]()  (ctype: 0 个人, 4096 群组)
+* _Path:_ [/chat/{ctype}/{cid}/users/{uid1, uid2 ...}]()
 * _Method:_ POST
 * _Body:_
 ```java
@@ -130,10 +130,15 @@ AppKey:
   "content": "消息内容", // (optional)
 }
 ```
-* _Result:_
+
+###广播消息
+* _Path:_ [/broadcast/{ctype}/{cid}]()
+* _Method:_ POST
+* _Body:_
 ```java
 {
-  "msgid": 123, // 消息id
+  "content_type": "消息内容类型", // (optional)
+  "content": "消息内容", // (optional)
 }
 ```
 
