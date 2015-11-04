@@ -6,7 +6,7 @@ enum CmdID {
  CmdID_CloseCS                    = 0x30002; // 关闭客服
  CmdID_TransferCS                 = 0x30003; // 客服转接  
  CmdID_GetConsultingList          = 0x30004; // 获取历史咨询列表
- CmdID_GetPengdingList            = 0x30005; // 获取待接入列表
+ CmdID_GetPendingList            = 0x30005; // 获取待接入列表
  CmdID_GetSessionList             = 0x30006; // 获取客服会话中列表
  CmdID_CSConfiguration            = 0x30007; // 客服配置
 }
@@ -69,14 +69,14 @@ message GetConsultingListResponse {
 ```
 ###获取待接入列表
 ```java
-message GetPengdingListRequest {
+message GetPendingListRequest {
 }
-message GetPengdingListResponse {
-    message Pengding {
+message GetPendingListResponse {
+    message Pending {
          required uint64   uid                       = 1;  // 用户id
          required uint64   consulting_time           = 2;  // 咨询时间
     }
-    repeated Pengding pengdings                        = 1;
+    repeated Pending pendings                        = 1;
 }
 ```
 ###获取客服会话中列表
