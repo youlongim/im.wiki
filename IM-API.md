@@ -147,13 +147,14 @@ enum CType {
 
   // 单聊
   CTYPE_USER        = 0;        // 用户
-  CTYPE_SYSTEM      = 1;        // 系统消息
-  CTYPE_CS          = 2;        // 客服
+  CTYPE_CS          = 1;        // 客服
+  CTYPE_SYSTEM      = 0x0F00;   // 系统消息
 
   // 群聊
   CTYPE_MULTI_MASK  = 0x1000;
   CTYPE_GROUP       = 0x1000;   // 普通群组
   CTYPE_CHATROOM    = 0x1001;   // 聊天室
+  CTYPE_BROADCAST   = 0x1F00;   // 广播
 }
 
 message ChatMsg {
