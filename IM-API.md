@@ -146,7 +146,7 @@ enum CmdID {
 	
 	CmdID_Chat                = 0x11001;  // 单聊
 	
-	CmdID_GroupChat           = 0x12001;  // 群聊
+	CmdID_MultiChat           = 0x12001;  // 群聊
 }
 
 enum CType {
@@ -233,6 +233,7 @@ message ChatMsgArrivedNotification {
 ###发送单聊消息
 ```java
 message ChatRequest {
+	optional uint32   ctype             = 1 [default=0];
 	required uint64   cuid              = 2;  // 用户id
 	optional string   content_type      = 10; // 内容类型
 	optional string   content           = 11; // 内容
@@ -244,12 +245,13 @@ message ChatResponse {
 
 ###发送群聊消息
 ```java
-message GroupChatRequest {
+message MultiChatRequest {
+	optional uint32   gtype             = 1 [default=0x1000]; // 群类型
 	required uint64   gid               = 2;  // 群id
 	optional string   content_type      = 10; // 内容类型
 	optional string   content           = 11; // 内容
 }
-message GroupChatResponse {
+message MultiChatResponse {
 	required uint64   msg_id            = 1; // 消息id
 }
 ```
