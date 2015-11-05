@@ -98,13 +98,20 @@ enum CmdID {
 
 ###登录
 ```java
+enum Platform {
+  UNKNOWN = 0;
+  PC      = 1;
+  ANDROID = 2;
+  IOS     = 3;
+  WEB     = 4;
+}
 message LoginRequest {
 	required uint64   tenant_id           = 1;
 	required uint64   uid                 = 2;
 	required uint64   point_id            = 3;
 	required string   response_code       = 4;  // nonce为key，对IM session作HMAC_MD5计算
 	optional uint32   crypto              = 5;  // 0 不加密，1 用seesion作为key对body采用TEA加密
-
+	optioanl uint32   platform            = 10; // 登陆平台
 }
 message LoginResponse {
 }
