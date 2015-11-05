@@ -21,10 +21,10 @@ _`attr: style`_
 _`attr: href style`_
 * &lt;img/&gt;
 _`attr: src width height`_    
-_e.g. `&lt;img src="store://(md5)" height="200" width="200" /&gt;`_
+_e.g. `<img src="store://(md5)" height="200" width="200" />`_
 * &lt;audio/&gt;
 _`attr: src duration(秒)`_    
-_e.g. `&lt;audio src="store://(md5)" duration="10" /&gt;`_
+_e.g. `<audio src="store://(md5)" duration="10" />`_
 
 ##Style
 * background-color
