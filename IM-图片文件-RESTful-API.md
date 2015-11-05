@@ -36,7 +36,7 @@ Sign: 签名验证
 * _Body:_ [bytes of object data]
 
 
-###获取图片 
+###下载图片 
 * _Path:_ [/picture/{image file md5 value}]()
 * _Method:_ GET
 * _Response:_ [bytes of object data]
