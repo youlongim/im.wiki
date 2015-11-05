@@ -18,6 +18,16 @@ Access-Token: 访问令牌
 Sign: 签名验证
 ```
 
+###获取图片信息
+* _Path:_ [/picture/{image file md5 value}]()
+* _Method:_ HEAD
+* _Response:_
+```java
+{
+  "update_time":12345 // 更新时间
+}
+```
+
 ###上传图片
 * _Path:_ [/picture/{image file md5 value}]()
 * _Content-Type:_ [image/jpeg]()
