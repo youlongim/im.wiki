@@ -21,6 +21,8 @@ _`attr: style`_
 _`attr: href style`_
 * &lt;img/&gt;
 _`attr: src width height`_
+* &lt;audio/&gt;
+_`attr: src width height`_
 
 ##Style
 * background-color
