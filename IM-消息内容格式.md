@@ -22,7 +22,7 @@ _`attr: href style`_
 * &lt;img/&gt;
 _`attr: src width height`_
 * &lt;audio/&gt;
-_`attr: src duration`_ // 秒
+_`attr: src duration(秒)`_
 
 ##Style
 * background-color
