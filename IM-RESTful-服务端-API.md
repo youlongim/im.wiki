@@ -40,7 +40,7 @@ AppKey:
 ###生成token
 * _Path:_ [/users/{uid}/token]()
 * _Method:_ POST
-* _Result_:_
+* _Result_:
 ```java
 {
   "access_token": "访问令牌",
