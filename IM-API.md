@@ -233,7 +233,7 @@ message ChatMsgArrivedNotification {
 ###发送单聊消息
 ```java
 message ChatRequest {
-	optional uint32   ctype             = 1 [default=0];
+	optional uint32   ctype             = 1;  // 不填默认对象类型为普通用户
 	required uint64   cuid              = 2;  // 用户id
 	optional string   content_type      = 10; // 内容类型
 	optional string   content           = 11; // 内容
@@ -246,7 +246,7 @@ message ChatResponse {
 ###发送群聊消息
 ```java
 message MultiChatRequest {
-	optional uint32   gtype             = 1 [default=0x1000]; // 群类型
+	optional uint32   gtype             = 1;  // 不填默认对象类型为普通群
 	required uint64   gid               = 2;  // 群id
 	optional string   content_type      = 10; // 内容类型
 	optional string   content           = 11; // 内容
