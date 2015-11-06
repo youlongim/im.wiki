@@ -49,10 +49,10 @@ AppKey:
 }
 ```
 
-###检查token
+###获取token sign
 * _Path:_ [/users/{uid}/token/{access_token}]()
 * _Method:_ GET
-* _Body_:
+* _Result_:
 ```java
 {
   "token_sign": "使用access_secret对token做HMAC_MD5计算"
