@@ -49,6 +49,16 @@ AppKey:
 }
 ```
 
+###检查token
+* _Path:_ [/users/{uid}/token/{access_token}]()
+* _Method:_ GET
+* _Body_:
+```java
+{
+  "token_sign": "使用access_secret对token做HMAC_MD5计算"
+}
+```
+
 ##好友
 ###查询好友列表
 * _Path:_ [/users/{uid}/friends]()
