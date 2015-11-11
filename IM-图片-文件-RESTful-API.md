@@ -61,7 +61,7 @@ Sign: 签名验证
 * _Result:_
 ```java
 {
-  "thumbnail": true //true生成缩略图成功 false 生产缩略图失败
+  "thumbnail": true //true生成缩略图成功 false 生成缩略图失败
 }
 ```
 
