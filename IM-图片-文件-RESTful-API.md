@@ -43,7 +43,7 @@ Sign: 签名验证
 ##图片
 
 ###上传图片
-* _Path:_ [/thumbnail/{原图md5值}?thumb_size=100]()
+* _Path:_ [/picture/{原图md5值}?thumb_size=100]()
 * _Content-Type:_ [image/jpeg, image/png, image/gif]()
 * _Content-Length_: 1234
 * _Method:_ PUT
