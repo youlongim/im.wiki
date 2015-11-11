@@ -25,6 +25,10 @@ _e.g. `<img src="store://(md5)" height="200" width="200" />`_
 * **&lt;audio/&gt;**
 _`attr: src duration(秒)`_    
 _e.g. `<audio src="store://(md5)" duration="10" />`_
+* **&lt;file/&gt;**
+_e.g. `<file src="store://(md5)" file_name="文件名" file_size="文件大小"/>`_
+* **&lt;location/&gt;**
+_e.g. `<location points="116.368624,39.986619" />`_
 
 ##Style
 * background-color
