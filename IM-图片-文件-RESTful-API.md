@@ -19,6 +19,8 @@ Access-Token: 访问令牌
 Sign: 签名验证
 ```
 
+##文件
+
 ###获取文件信息
 * _Path:_ [/file/{file md5 value}]()
 * _Method:_ HEAD
@@ -37,23 +39,11 @@ Sign: 签名验证
 * _Method:_ GET
 * _Response:_ [bytes of object data]
 
-###获取原图信息
-* _Path:_ [/picture/{picture md5 value}]()
-* _Method:_ HEAD
-* _Response:_
 
-###下载原图
-* _Path:_ [/picture/{picture md5 value}]()
-* _Method:_ GET
-* _Response:_ [bytes of object data]
-
-###获取缩略图信息
-* _Path:_ [/thumbnail/{picture md5 value}]()
-* _Method:_ HEAD
-* _Response:_
+##图片
 
 ###上传图片
-* _Path:_ [/thumbnail/{picture md5 value}]()
+* _Path:_ [/thumbnail/{原图md5值}?thumb_size=100]()
 * _Content-Type:_ [image/jpeg, image/png, image/gif]()
 * _Content-Length_: 1234
 * _Method:_ PUT
@@ -64,9 +54,23 @@ Sign: 签名验证
   "thumbnail": true //true生成缩略图成功 false 生成缩略图失败
 }
 ```
+###获取原图信息
+* _Path:_ [/picture/{原图md5值}]()
+* _Method:_ HEAD
+* _Response:_
+
+###下载原图
+* _Path:_ [/picture/{原图md5值}]()
+* _Method:_ GET
+* _Response:_ [bytes of object data]
+
+###获取缩略图信息
+* _Path:_ [/thumbnail/{原图md5值}]()
+* _Method:_ HEAD
+* _Response:_
 
 ###下载缩略图
-* _Path:_ [/thumbnail/{picture md5 value}]()
+* _Path:_ [/thumbnail/{原图md5值}]()
 * _Method:_ GET
 * _Response:_ [bytes of object data]
 
