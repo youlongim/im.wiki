@@ -37,3 +37,36 @@ Sign: 签名验证
 * _Method:_ GET
 * _Response:_ [bytes of object data]
 
+###获取原图信息
+* _Path:_ [/picture/{picture md5 value}]()
+* _Method:_ HEAD
+* _Response:_
+
+###下载原图
+* _Path:_ [/picture/{picture md5 value}]()
+* _Method:_ GET
+* _Response:_ [bytes of object data]
+
+###获取缩略图信息
+* _Path:_ [/thumbnail/{picture md5 value}]()
+* _Method:_ HEAD
+* _Response:_
+
+###上传图片
+* _Path:_ [/thumbnail/{picture md5 value}]()
+* _Content-Type:_ [image/jpeg, image/png, image/gif]()
+* _Content-Length_: 1234
+* _Method:_ PUT
+* _Body:_ [bytes of object data]
+* _Result:_
+```java
+{
+  "thumbnail": true //true生成缩略图成功 false 生产缩略图失败
+}
+```
+
+###下载缩略图
+* _Path:_ [/thumbnail/{picture md5 value}]()
+* _Method:_ GET
+* _Response:_ [bytes of object data]
+
