@@ -6,9 +6,9 @@ enum CmdID {
  CmdID_CloseCS                    = 0x30002; // 关闭客服
  CmdID_TransferCS                 = 0x30003; // 客服转接  
  CmdID_GetConsultingList          = 0x30004; // 获取历史咨询列表
- CmdID_GetPendingList            = 0x30005; // 获取待接入列表
- CmdID_GetSessionList             = 0x30006; // 获取客服会话中列表
- CmdID_CSConfiguration            = 0x30007; // 客服配置
+ CmdID_GetPendingList             = 0x30005; // 获取待接入列表
+ CmdID_GetSessionList             = 0x30006; // 获取会话中列表
+ CmdID_ConfigStaff                = 0x30007; // 客服人员配置（最大可接数)
 }
 
 enum Status{
@@ -93,11 +93,12 @@ message GetSessionListResponse {
 ```
 ###客服配置
 ```java
-message CSConfigurationRequest {
-    required  uint32   max_count                      = 1; // 最大条数
+message StaffConfigRequest {
+    required  uint32   max_count                     = 1; // 最大条数
 }
-message CSConfigurationResponse {
+message StaffConfigResponse {
 }
+
 ```
 
 
