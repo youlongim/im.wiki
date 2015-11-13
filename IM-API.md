@@ -270,3 +270,21 @@ message GetMultiChatStatusResponse{
     repeated Status status       = 1;
 }
 ```
+
+
+##Apple Push Server
+###CmdID
+```java
+enum CmdID {
+  CmdID_PushSetToken    = 0x20001; // 设置token
+}
+```
+
+###设置token
+```java
+message SetTokenRequest {
+  optional string token = 3;
+}
+message SetTokenResponse {
+}
+```
