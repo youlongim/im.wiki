@@ -85,8 +85,11 @@ AppKey:
 * _Path:_ [/users/{uid}/friends/{uid1, uid2...}]()
 * _Method:_ DELETE
 
-###获取我的群(普通群、讨论组)列表
-* _Path:_ [/users/groups]()
+
+##群组
+
+###获取用户的群(普通群、讨论组)列表
+* _Path:_ [/users/{uid}/groups]()
 * _Method: _ GET
 * _Result:
 ```java
@@ -97,9 +100,6 @@ AppKey:
   "role":权限
 }]
 ```
-
-
-##群组
 
 ###创建群组
 * _Path:_ [/groups/{gtype}]()
