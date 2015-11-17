@@ -266,6 +266,7 @@ message GetMultiChatStatusResponse{
       required uint64   cid               = 2;
       required uint64   acked_msg_id      = 3; // 已读的消息id
       required uint64   last_msg_id       = 4; // 最后的消息id
+      required uint64   msg_time          = 5; // 最后消息时间
     }
     repeated Status status       = 1;
 }
