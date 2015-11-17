@@ -120,11 +120,11 @@ AppKey:
 ```
 
 ###删除群组
-* _Path:_ [/groups/{gid}/{gtype}]()
+* _Path:_ [/groups/{gtype}/{gid}]()
 * _Method:_ Delete
 
 ###查询群成员列表
-* _Path:_ [/groups/{gid}/{gtype}/members?offset=0&limit=10]()
+* _Path:_ [/groups/{gtype}/{gid}/members?offset=0&limit=10]()
 * _Method:_ GET
 * _Result:_
 ```java
@@ -135,11 +135,11 @@ AppKey:
 ```
 
 ###添加群成员
-* _Path:_ [/groups/{gid}/{gtype}/members/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gtype}/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ PUT
 
 ###删除群成员
-* _Path:_ [/groups/{gid}/{gtype}/members/{uid1,uid2 ...}]()
+* _Path:_ [/groups/{gtype}/{gid}/members/{uid1,uid2 ...}]()
 * _Method:_ DELETE
 
 
