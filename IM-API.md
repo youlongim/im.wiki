@@ -167,7 +167,7 @@ enum CType {
 message ChatMsg {
 	optional uint64   sender_uid        = 1;  // 发送方uid
 	optional uint64   sender_point_id   = 2;  // 发送方登录点id
-	required uint64   msg_id            = 3;  // 消息id
+	optional uint64   msg_id            = 3;  // 消息id
 	required uint64   msg_time          = 4;  // 消息时间
 	optional string   content_type      = 10; // 内容类型
 	optional string   content           = 11; // 内容
