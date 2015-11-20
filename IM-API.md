@@ -216,6 +216,8 @@ message GetRecentContactsResponse {
 		required uint64   acked_msg_id      = 3; // 已读的消息id
 		required uint64   msg_time          = 4; // 联系时间
 		required uint64   last_msg_id       = 5; // 最后的消息id
+                required string   content_type      = 10;// 最后消息类型
+                required string   content           = 11;// 最后消息内容
 	}
   repeated  Contact contacts          = 1;
 }
@@ -267,6 +269,8 @@ message GetMultiChatStatusResponse{
       required uint64   acked_msg_id      = 3; // 已读的消息id
       required uint64   last_msg_id       = 4; // 最后的消息id
       required uint64   msg_time          = 6; // 最后消息时间
+      required string   content_type      = 10;// 最后消息类型
+      required string   content           = 11;// 最后消息内容
     }
     repeated Status status       = 1;
 }
