@@ -93,6 +93,8 @@ enum CmdID {
 	CmdID_Login = 0x1001;     // 登录
 	CmdID_Logout = 0x1002;    // 退出
 	CmdID_GetNonce = 0x1003;  // 获取随机数
+	CmdID_ForceOffline   = 0x1004;  // 强制下线
+	CmdID_BeForcedOffline = -0x1004; // 被踢下线通知
 }
 ```
 
