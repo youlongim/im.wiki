@@ -26,6 +26,7 @@ AppKey:
 * _Body:_
 ```java
 {
+  "password": "密码",
   "nickname": "昵称", // (optional)
   "avatar": "", // (optional)
 }
