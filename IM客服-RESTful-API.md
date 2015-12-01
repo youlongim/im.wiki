@@ -47,6 +47,7 @@ AppKey:
 ```java
 {
   "nickname": "昵称",
+  "password": "密码",
   "role": 0, // (optional) 客服角色 0 普通客服， 1 客服管理员
   "access_max": 10, // (optional) 最大接入数
 }
