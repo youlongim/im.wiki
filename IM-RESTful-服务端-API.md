@@ -60,8 +60,8 @@ AppKey:
 }
 ```
 
-###验证密码
-* _Path:_ [/users/authpwd/{uid}/{type}] (type:0 普通用户 1：客服)
+###验证密码(type:0 普通用户 1：客服)
+* _Path:_ [/users/authpwd/{uid}/{type}]() 
 * _Method:_ POST
 * _Body:_
 ```java
