@@ -60,19 +60,13 @@ AppKey:
 }
 ```
 
-###验证密码(type:0 普通用户 1：客服)
-* _Path:_ [/users/authpwd/{uid}/{type}]() 
+###验证密码
+* _Path:_ [/users/password/{uid}]() 
 * _Method:_ POST
 * _Body:_
 ```java
 {
-  "password": "密码"
-}
-```
-* _Result_:
-```java
-{
-  "result": true or false
+  "password": "密码" // password + "ylim" md5值
 }
 ```
 
