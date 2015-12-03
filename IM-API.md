@@ -59,7 +59,7 @@ enum CmdID {
 ```java
 message AuthPwdRequest {
 	required uint64   tenant_id           = 1;
-	required string   username            = 2;
+	required uint64   uid                 = 2;
 	required string   pwd                 = 3;
 }
 message AuthPwdResponse {
