@@ -62,7 +62,7 @@ AppKey:
 
 ###验证密码
 * _Path:_ [/users/{uid}/password]() 
-* _Method:_ POST
+* _Method:_ HEAD
 * _Body:_
 ```java
 {
