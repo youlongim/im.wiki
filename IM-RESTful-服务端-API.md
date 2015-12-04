@@ -60,16 +60,6 @@ AppKey:
 }
 ```
 
-###验证密码
-* _Path:_ [/users/{uid}/password]() 
-* _Method:_ POST
-* _Body:_
-```java
-{
-  "hashcode": "密码" // password + "ylim" md5值
-}
-```
-
 ##好友
 ###查询好友列表
 * _Path:_ [/users/{uid}/friends]()
