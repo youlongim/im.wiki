@@ -55,21 +55,6 @@ enum CmdID {
 }
 ```
 
-###验证密码
-```java
-message AuthPwdRequest {
-	required uint64   tenant_id           = 1;
-	required uint64   uid                 = 2;
-	required string   pwd                 = 3;
-}
-message AuthPwdResponse {
-	required uint64   uid                 = 1;  // 用户id
-	required uint64   point_id            = 2;  // 登录点id
-	required string   session             = 3;  // IM session
-	required string   access_addr         = 4;  // 接入地址
-}
-```
-
 ###验证令牌
 ```java
 message AuthTokenRequest {
