@@ -50,7 +50,6 @@ message Body {
 ###CmdID
 ```java
 enum CmdID {
-	CmdID_AuthPwd = 0x0001; // 验证密码
 	CmdID_AuthToken = 0x0002; // 验证令牌
 }
 ```
