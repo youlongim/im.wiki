@@ -141,7 +141,7 @@ enum CType {
   // 单聊
   CTYPE_USER        = 0;        // 用户
   CTYPE_CS          = 1;        // 客服
-  CTYPE_SYSTEM      = 0x0F00;   // 好友系统消息
+  CTYPE_SYSTEM      = 0x0F00;   // 系统消息 (cid:0 其他， cid:1 好友 cid:2 群组）
 
   // 群聊
   CTYPE_MULTI_MASK  = 0x1000;
