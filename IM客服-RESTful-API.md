@@ -98,3 +98,50 @@ AppKey:
   "role": 0
 }]
 ```
+
+
+#客户端
+##Header
+```
+Content-Type:application/json
+Tenant-Id:123
+Access-Token: 访问令牌
+Sign: 签名验证
+```
+
+##客服
+###查看客服列表
+* _Path:_ [/cs/staffs]()
+* _Method:_ GET
+* _Result:_
+```java
+[{
+  "id": 123,
+  "nickname": "昵称",
+  "role": 0
+}]
+```
+
+###查看客服信息
+* _Path:_ [/cs/staffs/{id}]()
+* _Method:_ GET
+* _Result:_
+```java
+{
+  "id": 123,
+  "nickname": "昵称",
+  "role": 0, 
+  "access_max": 10 //最大接入数
+}
+```
+
+###修改客服信息
+* _Path:_ [/cs/staffs/{id}]()
+* _Method:_ PUT
+* _Body:_
+```java
+{
+  "nickname": "昵称", // (optional) 
+  "access_max": 10, // (optional) 最大接入数
+}
+```
