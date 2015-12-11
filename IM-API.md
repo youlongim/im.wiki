@@ -165,7 +165,8 @@ message ChatMsg {
 ```java
 message LoadChatRequest {
 	required uint32   ctype             = 1; // 联系人(用户/群)类型
-	required uint64   cid               = 2; // 联系人(用户/群)id
+	required uint64   cid               = 2; // 联系人/群/服务id
+        optional uint64   end_uid           = 6; // NA/NA/被服务对象用户id
 	optional uint64   start_msg_id      = 3; // 开始消息id
 	optional uint64   end_msg_id        = 4; // 结束消息id
 	required uint32   max_count         = 5; // 获取最大数量
@@ -182,6 +183,7 @@ message SetReadRequest {
 	required uint32   ctype             = 1; // 联系人(用户/群)类型
 	required uint64   cid               = 2; // 联系人(用户/群)id
 	required uint64   msg_id            = 3; // 消息id
+        optional uint64   end_uid           = 6; // NA/NA/被服务对象用户id
 }
 message SetReadResponse {
 }
@@ -214,6 +216,7 @@ message GetRecentContactsResponse {
 message ChatMsgArrivedNotification {
 	required uint32   ctype             = 1;  // 联系人(用户/群)类型
 	required uint64   cid               = 2;  // 联系人(用户/群)id
+        optional uint64   end_uid           = 3; // NA/NA/被服务对象用户id
 	repeated ChatMsg  msgs              = 10; // 消息
 }
 ```
@@ -222,7 +225,8 @@ message ChatMsgArrivedNotification {
 ```java
 message ChatRequest {
 	optional uint32   ctype             = 1;  // 不填默认对象类型为普通用户
-	required uint64   cuid              = 2;  // 用户id
+	required uint64   cid               = 2; // 联系人/服务id
+        optional uint64   end_uid           = 3; // NA/被服务对象用户id
 	optional string   content_type      = 10; // 内容类型
 	optional string   content           = 11; // 内容
 }
