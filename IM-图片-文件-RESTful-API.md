@@ -28,7 +28,7 @@ Sign: 签名验证
 
 ###上传文件
 * _Path:_ [/file/{file md5 value}]()
-* _Content-Type:_ [image/jpeg, audio/amr]()
+* _Content-Type:_ [image/jpeg, audio/ogg]()
 * _Content-Length_: 1234
 * _Method:_ PUT
 * _Body:_ [bytes of object data]
