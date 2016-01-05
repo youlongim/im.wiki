@@ -213,7 +213,8 @@ message GetRecentContactsResponse {
 ```java
 message ChatMsgArrivedNotification {
 	required uint32   ctype             = 1;  // 联系人(用户/群)类型
-	required uint64   cid               = 2;  // 联系人(用户/群)id
+	required uint64   cid               = 2; // 联系人/群/服务id
+       optional uint64   uid               = 3; // 联系人/NA/被服务对象用户id
 	repeated ChatMsg  msgs              = 10; // 消息
 }
 ```
