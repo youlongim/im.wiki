@@ -128,6 +128,7 @@ enum CmdID {
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
 	CmdID_GetMultiChatStatus  = 0x10004;  // 获取多人会话状态信息
+        CmdID_DeleteContact       = 0x10005;  // 删除联系人
 	CmdID_ChatMsgArrived      = -0x10001; // 聊天消息到达通知
 	
 	CmdID_Chat                = 0x11001;  // 单聊
@@ -262,7 +263,16 @@ message GetMultiChatStatusResponse{
     repeated Status status       = 1;
 }
 ```
+###从最近联系人列表删除
+```java
+message DeleteContactRequest{
+    required uint32   ctype             = 1; // 联系人类型
+    required uint64   cid               = 2; // 联系人id /群id/服务号id
+}
+message DeleteContactResponse{
 
+}
+```
 
 ##Apple Push Server
 ###CmdID
