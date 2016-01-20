@@ -178,3 +178,12 @@ AppKey:
 }
 ```
 
+###添加好友
+* _Path:_ [/groups/{gtype}/{gid}/banSpeech/{uid}]()
+* _Method:_ PUT
+* _Body:_
+```java
+{
+  "forbid": 0 // 是否禁言 0 不禁言， 1 禁言
+}
+```
