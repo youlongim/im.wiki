@@ -179,7 +179,7 @@ AppKey:
 ```
 
 ###群内禁言
-* _Path:_ [/groups/{gtype}/{gid}/banSpeech/{uid}]()
+* _Path:_ [/groups/{gtype}/{gid}/banSpeech/{uid1, uid2...}]()
 * _Method:_ PUT
 * _Body:_
 ```java
