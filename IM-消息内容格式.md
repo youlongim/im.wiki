@@ -70,3 +70,7 @@ _e.g. `<location points="116.368624,39.986619" />`_
 ```xml
 <message type="group removed"><group id="123", type="4096" /></message>
 ```
+##是否被禁言
+```xml
+<message type="group don speech"><group id="123", type="4096" forbid="0"/></message>
+```
