@@ -178,7 +178,7 @@ AppKey:
 }
 ```
 
-###添加好友
+###群内禁言
 * _Path:_ [/groups/{gtype}/{gid}/banSpeech/{uid}]()
 * _Method:_ PUT
 * _Body:_
