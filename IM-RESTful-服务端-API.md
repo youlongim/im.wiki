@@ -159,6 +159,7 @@ AppKey:
 ###发送系统消息
 * _Path:_ [/chat/{ctype}/{cid}/users/{uid1, uid2 ...}]() //系统消息(cid:0 其他， cid:1 好友 cid:2 群组）
 * _Path:_ [/chat/{ctype}/{cid}/groups/{gtype}/{gid}]()
+* _Path:_ [/csnotify/{ctype}/{cid}/{uid}]()//客服消息
 * _Method:_ POST
 * _Body:_
 ```java
