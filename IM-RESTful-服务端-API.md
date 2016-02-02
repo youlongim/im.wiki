@@ -157,7 +157,7 @@ AppKey:
 
 ##消息
 ###发送系统消息,发客服消息
-* _Path:_ [/chat/{ctype}/{cid}/users/{uid1, uid2 ...}]() //系统消息(cid:0 其他， cid:1 好友 cid:2 群组），客服发消息 cid为服务号id，ctype指定是系统消息，还是客服消息
+* _Path:_ [/chat/{ctype}/{cid}/users/{uid1, uid2 ...}]() //系统消息(cid:0 其他， cid:1 好友 cid:2 群组），客服发消息 cid为服务号id，ctype指的是系统消息，还是客服消息
 * _Path:_ [/multichat/groups/{gtype}/{gid}]()
 * _Method:_ POST
 * _Body:_
