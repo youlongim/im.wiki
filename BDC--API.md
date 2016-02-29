@@ -1,4 +1,4 @@
-#状态码code
+#状态码
 
 #API
 ##Header
