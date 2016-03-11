@@ -187,3 +187,16 @@ AppKey:
   "forbid": 0 // 是否禁言 0 不禁言， 1 禁言
 }
 ```
+
+###强踢
+* _Path:_ [/users/{uid}/kick]()
+* _Method:_ POST
+* _Body:_
+```java
+{
+  {
+"reason_code":100,   //被踢原因code
+"reason_message":""  //被踢具体原因
+}
+}
+```
