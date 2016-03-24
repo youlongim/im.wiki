@@ -198,3 +198,19 @@ AppKey:
    "reason_message":""  //被踢具体原因
 }
 ```
+###获取用户在群聊某段时间内的发消息条数
+* _Path:_ [/chat/{uid}/{gid}/{ctype}]()
+* _Method:_ POST
+* _Body:_
+```java
+{
+  "start_time": 1458790714,
+  "end_time": 1468754521 
+}
+```
+* _Result:_
+```java
+{
+  "count": 20
+}
+```
