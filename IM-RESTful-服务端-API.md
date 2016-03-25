@@ -203,9 +203,13 @@ AppKey:
 * _Method:_ POST
 * _Body:_
 ```java
-{
+ {
   "start_time": 1458790714,
-  "end_time": 1468754521 
+  "end_time": 1468754521,
+  "groups":[
+     {"gid":21157,"ctype":4096},
+     {"gid":46746,"ctype":4097}
+   ]
 }
 ```
 * _Result:_
