@@ -199,7 +199,7 @@ AppKey:
 }
 ```
 ###获取用户在群聊某段时间内的发消息条数
-* _Path:_ [/chat/{uid}/{gid}/{ctype}]()
+* _Path:_ [/chat/{uid}]()
 * _Method:_ POST
 * _Body:_
 ```java
