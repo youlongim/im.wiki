@@ -170,6 +170,7 @@ message LoadChatRequest {
 	optional uint64   start_msg_id      = 3; // 开始消息id
 	optional uint64   end_msg_id        = 4; // 结束消息id
 	required uint32   max_count         = 5; // 获取最大数量
+        optional uint64   msg_time          = 6; // 时间
 }
 message LoadChatResponse {
 	repeated ChatMsg  msgs              = 1;
