@@ -128,8 +128,8 @@ enum CmdID {
 	CmdID_LoadMsgs            = 0x10002;  // 读取聊天记录
 	CmdID_SetRead             = 0x10003;  // 设置已读
 	CmdID_GetMultiChatStatus  = 0x10004;  // 获取多人会话状态信息
-        CmdID_DeleteContact       = 0x10005;  // 删除联系人
-        CmdID_LoadSysMsgs         = 0x10104;  // 读取未读系统消息
+    CmdID_DeleteContact       = 0x10005;  // 删除联系人
+    CmdID_LoadSysMsgs         = 0x10104;  // 读取未读系统消息
 	CmdID_ChatMsgArrived      = -0x10001; // 聊天消息到达通知
 	CmdID_Chat                = 0x11001;  // 单聊
 	
