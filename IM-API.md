@@ -149,6 +149,7 @@ enum CType {
   CTYPE_GROUP       = 0x1000;   // 普通群组
   CTYPE_CHATROOM    = 0x1001;   // 聊天室
   CTYPE_BROADCAST   = 0x1F00;   // 广播
+  CTYPE_VOICEROOM   = 0x1002;   // 语聊房间
 }
 
 message ChatMsg {
@@ -301,5 +302,4 @@ message LoadSysMsgsResponse {
   repeated ChatMsg  msgs              = 1;
 }
 ```
-
 
